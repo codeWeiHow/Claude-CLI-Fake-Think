@@ -6,5 +6,6 @@
   "author": {
     "name": "Chawy"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
 }
