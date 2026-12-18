@@ -7,6 +7,8 @@ AI 时代的救星来了！这个 Claude CLI mod 可以让你的 Claude CLI 永�
 
 Claude Code mod：输入 `/fake`，画面就会开始播放仿 Claude CLI 正在处理需求的动画；再输入一次 `/fake` 关闭。
 
+![示意动画](assets/demo.gif)
+
 ## 功能
 
 - 开启时清空画面上的对话（只是隐藏，关闭后会全部回来）

@@ -7,6 +7,8 @@ Your savior for the AI era is here! This Claude CLI mod keeps your Claude CLI fo
 
 A Claude Code mod: type `/fake` and your screen starts playing an animation that mimics Claude CLI working on a task; type `/fake` again to turn it off.
 
+![Demo (illustration)](assets/demo.gif)
+
 ## Features
 
 - Clears the conversation on screen when turned on (only hidden; everything comes back when you turn it off)
