@@ -1,0 +1,10 @@
+{
+  "name": "fake-think",
+  "version": "0.3.0",
+  "description": "/fake 切換假裝思考運行模式:本機播放仿 Claude CLI 處理需求的動畫,不消耗 token",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Chawy"
+  },
+  "license": "MIT"
+}

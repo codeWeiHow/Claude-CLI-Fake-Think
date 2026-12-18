@@ -1,0 +1,14 @@
+{
+  "name": "fake-think",
+  "owner": {
+    "name": "Chawy"
+  },
+  "description": "fake-think:仿 Claude CLI 處理需求的本機動畫 mod",
+  "plugins": [
+    {
+      "name": "fake-think",
+      "source": "./",
+      "description": "/fake 切換假裝思考運行模式:本機播放仿 Claude CLI 處理需求的動畫,不消耗 token"
+    }
+  ]
+}
